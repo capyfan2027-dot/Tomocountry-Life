@@ -1,0 +1,6 @@
+{
+  "name": "Isla Countryball: Vida en Apartamentos",
+  "description": "Simulación social y vida cotidiana estilo Tomodachi Life protagonizada por Countryballs en un edificio de apartamentos y una isla viva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
